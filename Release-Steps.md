@@ -7,6 +7,7 @@ To produce a release, follow the steps below.
 1. Change version in *appveyor.yml* and *README.md* (e.g., 1.0.2)
 1. Add release notes file to *VsPackage/Resources/ReleaseNotes* if does not yet exist 
   * For the links to work on both GitHub and in our release notes dialog, make sure to only use *absolute* links (e.g. `[#48](https://github.com/csoltenborn/GoogleTestAdapter/issues/48)` instead of `#48`)
+1. Add version and date to *VsPackage/ReleaseNotes/History.cs*
 1. Commit
 1. Create tag as described above with name `v1.0.2`
   * SourceTree: Check "Lightweight tag" at advanced tag options
