@@ -16,8 +16,7 @@ To produce a release, follow the steps below.
   * SourceTree: Check "Push all tags" at push dialog
 1. Wait for AppVeyor build to finish (which deploys the release to GitHub)
 1. Check release on GitHub, publish release if everything is fine
-1. Download resulting vsix file
-1. Upload vsix file at VS Gallery
+1. Download resulting vsix file and upload it to the VS Gallery
 1. If necessary: update description at VS Gallery
 
 After pushing, `README.md` points to a not yet existing release - make sure to finish the rest of the process asap.
