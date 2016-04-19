@@ -5,6 +5,8 @@ Releases are created from master branch. A commit results in a release deployed 
 To produce a release, follow the steps below.
 
 1. Change version in *appveyor.yml* and *README.md* (e.g., 1.0.2)
+1. Add release notes to *VsPackage/Resources/ReleaseNotes*
+  * For the links to work on both GitHub and in our release notes dialog, make sure to only use *absolute* links (e.g. `[#48](https://github.com/csoltenborn/GoogleTestAdapter/issues/48)` instead of `#48`)
 1. Commit
 1. Create tag as described above with name `v1.0.2`
   * SourceTree: Check "Lightweight tag" at advanced tag options
@@ -12,8 +14,7 @@ To produce a release, follow the steps below.
 1. Push master branch with tag
   * SourceTree: Check "Push all tags" at push dialog
 1. Wait for AppVeyor build to finish (which deploys the release to GitHub)
-1. Create release notes on GitHub
-1. Publish release on GitHub
+1. Check release on GitHub, publish release if everything is fine
 1. Download resulting vsix file
 1. Upload vsix file at VS Gallery
 1. If necessary: update description at VS Gallery
