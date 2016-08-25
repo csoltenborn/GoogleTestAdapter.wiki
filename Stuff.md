@@ -1,0 +1,1 @@
+[Download stats of our releases](http://www.somsubhra.com/github-release-stats/?username=csoltenborn&repository=GoogleTestAdapter)
