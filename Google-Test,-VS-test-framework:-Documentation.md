@@ -18,6 +18,7 @@
 
 #### VS Test Framework API
 
+* The official [vstest documentation](https://github.com/Microsoft/vstest-docs) and, even better, the [source code](https://github.com/Microsoft/vstest)
 * [Writing a Visual Studio 2012 Unit Test Adapter](http://blogs.msdn.com/b/visualstudioalm/archive/2012/07/31/writing-a-visual-studio-2012-unit-test-adapter.aspx)
 * [Anatomy of the Chutzpah test adapter for VS 2012 RC](http://matthewmanela.com/blog/anatomy-of-the-chutzpah-test-adapter-for-vs-2012-rc/)
 * [Writing loggers for command line test runner vstest.console.exe](http://blogs.msdn.com/b/vikramagrawal/archive/2012/07/26/writing-loggers-for-command-line-test-runner-vstest-console-exe.aspx)
