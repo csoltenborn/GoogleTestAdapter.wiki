@@ -1,3 +1,23 @@
+## Branching strategy
+The GTA project follows a simple branching strategy:
+* Releases are created from `master`
+* Development is done on `develop`
+* Bugfixes are done on `master` and merged into `develop`
+* Feature branches are based on `develop` (and only merged into that branch)
+  * Naming scheme: `#{issue number}_{feature name/description}`
+  * Finite lifetime (in contrast to `master`and `develop`)
+  * For local branches, rebasing is preferred (but not required)
+  * Branches are merged without squashing
+* Acceptance testing happens on `develop`
+* Releases are created by merging `develop` into `master`
+
+
+## Generating fused Google Test source
+* Change to directory `googletest\googletest\scripts`
+* Execute command `python fuse_gtest_files.py fused-src`
+
+
+## Release steps
 Releases are created from master branch. A commit results in a release deployed on GitHub if that commit is tagged in [a certain way](http://help.appveyor.com/discussions/problems/3960-build-on-tag-wrongly-thinks-its-on-a-different-branch-than-master):
 * The tag needs to be [lightweight](https://git-scm.com/book/en/v2/Git-Basics-Tagging#Lightweight-Tags)
 * The tag needs to point at the same commit as the `master` branch 
