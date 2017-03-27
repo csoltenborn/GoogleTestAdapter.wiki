@@ -14,9 +14,10 @@
 
 ### Coding of tests
 * code completion doesn't alway work
-  * create new class, compile
-  * create test referencing class => no code completion
-  * compile test => code completion
+  * how to reproduce:
+    * create new class, compile
+    * create test referencing class => no code completion
+    * compile test => code completion
   * might be settings and installation specific, though (reproducable and minimal example needed): user... 
     * uses VisualAssist
     * deactivated *background compilation*
