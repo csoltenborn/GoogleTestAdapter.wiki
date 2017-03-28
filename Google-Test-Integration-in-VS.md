@@ -31,6 +31,6 @@
 ### Test adapter framework
 * make output streams available (also when debugging)
   * `LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output
-* make it easy to launch test executables exactly as if they are launched with "F5"
+* make it easy to launch test executables exactly as if they were launched with "F5"
   * e.g., DLLs configured through *Project -> Properties -> Linker -> Input -> Additional Dependencies* have to be added through our *PATH extension* option
   * access to project settings of test executable is difficult (and thus we don't do it)
