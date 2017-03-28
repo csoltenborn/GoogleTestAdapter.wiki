@@ -2,7 +2,7 @@
 * Google Test projects are difficult to set up
   * What about *New project -> Google Test*?
   * What about *New C++ item -> Google Test Class*
-    * Or *New C++ item -> [[Type] Parameterized|Fixture] Google Test*?
+    * Or *New C++ item -> [[Type] Parameterized|Fixture] Google Test [with support for traits]*?
 * Code in executables is difficult to test
   * pre-build step of test project: create `.lib` file from `.exe` file
   * can be avoided by creating minimal `.exe` project, but this can be cumbersome for large legacy projects - therefore:
