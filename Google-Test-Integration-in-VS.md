@@ -28,7 +28,7 @@
 ### Test execution
 * nothing so far :-)
 
-### Test adapter framework
+### Test adapter development
 * make output streams available (also when debugging)
   * `LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output
 * make it easy to launch test executables exactly as if they were launched with "F5"
