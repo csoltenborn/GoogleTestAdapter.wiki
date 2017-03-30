@@ -1,5 +1,5 @@
 ### Project setup
-* On VS2017, Google Test projects need to be built with VS setting *Linker -> Debugging -> Generate debug info* set to `/DEBUG:FULL`
+* On VS2017, Google Test projects need to be built with VS setting *Linker -> Debugging -> Generate debug info* set to `/DEBUG:FULL` to receive test locations
   * Reason: DIA library does not support binaries built with other settings
   * See MS issue TODO 
 * Google Test projects are difficult to set up
