@@ -69,6 +69,8 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
     * Tests with fixtures
     * Parameterized tests
     * Type parameterized tests
+* Pointer to our *SampleTests* solution?
+  * Certainly needs some cleanup, but covers most functionality of Google Test/Google Test Adapter
 
 ### TODOs for the meeting
 * Work out code completion example with affected user
