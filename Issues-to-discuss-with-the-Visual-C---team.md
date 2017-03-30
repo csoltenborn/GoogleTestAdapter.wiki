@@ -1,3 +1,5 @@
+Microsoft has reached out to us for the sake of discussing ways to improve Google Test support based on our adapter. The following points are to be discussed with the Visual C++ team.
+
 ### Project setup
 * On VS2017, Google Test projects need to be built with VS setting *Linker -> Debugging -> Generate debug info* set to `/DEBUG:FULL` to receive test locations
   * Reason: DIA library does not support binaries built with other settings
@@ -70,4 +72,5 @@
 
 ### TODOs for the meeting
 * Work out code completion example with affected user
+* Go through our issues
 * Check out options to add project/file templates to VS
