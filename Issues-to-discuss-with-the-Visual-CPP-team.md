@@ -20,18 +20,10 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
     * can VS make this easier?
 
 ### Coding of tests
-* code completion doesn't alway work
-  * how to reproduce:
-    * create new class, compile
-    * create test referencing class => no code completion
-    * compile test => code completion
-  * might be settings and installation specific, though (reproducable and minimal example needed): user... 
-    * uses VisualAssist
-    * deactivated *background compilation*
-    * deactivated some IntelliSense settings
+* nothing so far
 
 ### Test execution
-* nothing so far :-)
+* nothing so far
 
 ### Test adapter development
 * make it easy to launch test executables exactly as if they were launched with "F5"
@@ -73,6 +65,23 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * Certainly needs some cleanup, but covers most functionality of Google Test/Google Test Adapter
 
 ### TODOs for the meeting
-* Work out code completion example with affected user
 * Go through our issues
 * Check out options to add project/file templates to VS
+
+
+### Old stuff
+* code completion doesn't alway work
+  * how to reproduce:
+    * create new class, compile
+    * create test referencing class => no code completion
+    * compile test => code completion
+  * might be settings and installation specific, though (reproducable and minimal example needed): user... 
+    * uses VisualAssist
+    * deactivated *background compilation*
+    * deactivated some IntelliSense settings
+  * Investigation has revealed that Visual Assist is probably the reason
+    * IntelliSense is deactivated
+    * command completion works within productivity code (as long as VA is activated)
+    * the fact that our user doesn't have problems after compiling the test for the first time might imply that VA has issues with macros
+      * might be a good idea to contact VA support about this
+    * therefore we will not discuss this on monday
