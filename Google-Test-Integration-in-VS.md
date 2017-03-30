@@ -1,4 +1,7 @@
 ### Project setup
+* On VS2017, Google Test projects need to be built with VS setting *Linker -> Debugging -> Generate debug info* set to `/DEBUG:FULL`
+  * Reason: DIA library does not support binaries built with other settings
+  * See MS issue TODO 
 * Google Test projects are difficult to set up
   * What about *New project -> Google Test*?
   * What about *New C++ item -> Google Test Class*
@@ -29,12 +32,42 @@
 * nothing so far :-)
 
 ### Test adapter development
-* make output streams available (also when debugging)
-  * `LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output
 * make it easy to launch test executables exactly as if they were launched with "F5"
   * e.g., DLLs configured through *Project -> Properties -> Linker -> Input -> Additional Dependencies* have to be added through our *PATH extension* option
   * access to project settings of test executable is difficult (and thus we don't do it)
+* Provide ways to adjust test explorer GUI
+  * E.g., parallel test execution has not been supported before VS2015.1, so we rolled our own support, but the (non-functional) *Parallel test execution* button is confusing for our users
+* make output streams available (also when debugging)
+  * `LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output
 * Provide "support" for authors of test adapters
   * E.g., we haven't yet figured out why our adapter doesn't work with *Run after build*
   * E.g., our adapter used to not receive *Test run canceled* events, and we don't know how we fixed this
   * A dedicated place to ask questions such as those would be nice
+  * Could also make sure that issues such as [this one](https://connect.microsoft.com/VisualStudio/feedback/details/2288116/te-processhost-managed-exe-drops-some-test-results-when-reported-too-fast) (link broken :-) ) would be taken more seriously by MS
+    * We spent quite a bit of time on this bug (including decompiling, providing sample solution, description of bug fix) and were rather annoyed about it being closed
+
+### Stuff to be covered by the blog entry
+* Options
+  * Print test output
+  * Additional test execution parameters
+  * Kill processes on cancel
+  * PATH extension
+  * Regex for test discovery
+  * Parallel test execution
+  * Debug mode (in case of problems)
+* Traits support
+  * With custom macros
+  * With regexes in options
+* Toolbar
+* Google Test
+  * Option *Break on failure*
+  * Option *Catch exceptions*
+  * Different test types?
+    * Simple tests
+    * Tests with fixtures
+    * Parameterized tests
+    * Type parameterized tests
+
+### TODOs for the meeting
+* Work out code completion example with affected user
+* Check out options to add project/file templates to VS
