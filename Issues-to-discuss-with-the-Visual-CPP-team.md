@@ -6,7 +6,7 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * See MS issue TODO 
 * Google Test projects are difficult to set up
   * What about *New project -> Google Test*?
-  * What about *New C++ item -> Google Test Class*
+  * What about *New C++ item -> Google Test Class*?
     * Or *New C++ item -> [[Type] Parameterized|Fixture] Google Test [with support for traits]*?
 * Code within executables is difficult to test
   * pre-build step of test project: create `.lib` file from `.exe` file
