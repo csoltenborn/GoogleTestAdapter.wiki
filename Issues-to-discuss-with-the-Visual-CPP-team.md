@@ -20,26 +20,32 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * What about *New project -> Google Test*?
   * What about *New C++ item -> Google Test Class*?
     * Or *New C++ item -> [[Type] Parameterized|Fixture] Google Test [with support for traits]*?
-* Extend support for parameterized / data driven tests
+* Extend support for parameterized / data driven tests. Current state:
+  * One test case per parameterized test case set is reported to VS
+  * At test execution time, one test result per parameter value is reported to VS (all test results refer to same test case)
+  * Drawback: after test discovery, it is not possible to execute test cases for single parameter values (all or nothing)
 
 ### Improving the test adapter developer experience
 * Provide "support" for authors of test adapters
-  * E.g., we haven't yet figured out why our adapter doesn't work with *Run after build*
-  * E.g., our adapter used to not receive *Test run canceled* events, and we don't know how we fixed this
+  * Example questions we would like to ask/would have asked in the past:
+    * We haven't yet figured out why our adapter doesn't work with *Run after build*
+    * Our adapter used to not receive *Test run canceled* events, and we don't know how we fixed this
+    * DIA library is difficult to access
+      * Different DLLs for different VS versions
+      * Access via CLSID apparently stopped working with VS2017
+      * Would be nice to know how to this "the right way" (and improve user experience by not breaking our adapter that often)
+    * Our "multi-version" support for test adapter framework is fragile / not future proof
   * A dedicated place to ask questions such as those would be nice
   * Could also make sure that issues such as [this one](https://connect.microsoft.com/VisualStudio/feedback/details/2288116/te-processhost-managed-exe-drops-some-test-results-when-reported-too-fast) (link broken :-) ) would be taken more seriously by MS
     * We spent quite a bit of time on this bug (including decompiling, providing sample solution, description of bug fix) and were rather annoyed about it being closed
-  * DIA library is difficult to access
-    * TODO
-  * our "multi-version" support for test adapter framework is fragile / not future proof
 * Provide Azure resources to enable us to implement real end-to-end tests (maybe even UI tests)
-  * Most quality issues arise from VS integration, which is pretty hard to test
+  * Most quality issues arise from VS integration, which is pretty hard to test automatically
+    * And cumbersome to test manually due to VS versions/editions supported
   * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropirate VS licenses :-)
 * make output streams available (also when debugging)
-  * `LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output
+  * `IFrameworkHandle.LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output (to our knowledge)
 * Provide certificate for signing VSIX
-  * No one has requested this - might still give users a slightly better installation experience
-
+  * Note that no one has requested this - might still give users a slightly better installation experience
 
 ### Stuff to be covered by the blog entry
 * Options
@@ -64,26 +70,6 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
     * Type parameterized tests
 * Pointer to our *SampleTests* solution?
   * Certainly needs some cleanup, but covers most functionality of Google Test/Google Test Adapter
-
-
-### Old stuff
-* code completion doesn't alway work
-  * how to reproduce:
-    * create new class, compile
-    * create test referencing class => no code completion
-    * compile test => code completion
-  * might be settings and installation specific, though (reproducable and minimal example needed): user... 
-    * uses VisualAssist
-    * deactivated *background compilation*
-    * deactivated some IntelliSense settings
-  * Investigation has revealed that Visual Assist is probably the reason
-    * IntelliSense is deactivated
-    * command completion works within productivity code (as long as VA is activated)
-    * the fact that our user doesn't have problems after compiling the test for the first time might imply that VA has issues with macros
-      * might be a good idea to contact VA support about this
-    * therefore we will not discuss this on monday
-* Provide ways to adjust test explorer GUI
-  * E.g., parallel test execution has not been supported before VS2015.1, so we rolled our own support, but the (non-functional) *Parallel test execution* button is confusing for our users
 
 ### Project setup
 * Code within executables is difficult to test
