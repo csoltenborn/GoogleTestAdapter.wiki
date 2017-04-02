@@ -61,10 +61,6 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
 * Pointer to our *SampleTests* solution?
   * Certainly needs some cleanup, but covers most functionality of Google Test/Google Test Adapter
 
-### TODOs for the meeting
-* Go through our issues
-* Check out options to add project/file templates to VS
-
 
 ### Old stuff
 * code completion doesn't alway work
