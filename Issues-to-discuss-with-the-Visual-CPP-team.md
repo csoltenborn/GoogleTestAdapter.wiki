@@ -30,6 +30,7 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
     * We spent quite a bit of time on this bug (including decompiling, providing sample solution, description of bug fix) and were rather annoyed about it being closed
   * DIA library is difficult to access
     * TODO
+  * our "multi-version" support for test adapter framework is fragile / not future proof
 * Provide Azure resources to enable us to implement real end-to-end tests (maybe even UI tests)
   * Most quality issues arise from VS integration, which is pretty hard to test
   * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropirate VS licenses :-)
