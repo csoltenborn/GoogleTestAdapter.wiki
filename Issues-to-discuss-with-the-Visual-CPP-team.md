@@ -2,8 +2,8 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
 
 ### Project setup
 * On VS2017, Google Test projects need to be built with VS setting *Linker -> Debugging -> Generate debug info* set to `/DEBUG:FULL` to receive test locations
-  * Reason: DIA library does not support binaries built with other settings
-  * See MS issue TODO 
+  * Reason: DIA library does not support enumeration of global symbols with partial PDBs
+  * https://developercommunity.visualstudio.com/content/problem/4631/dia-sdk-still-doesnt-support-debugfastlink.html
 * Google Test projects are difficult to set up
   * What about *New project -> Google Test*?
   * What about *New C++ item -> Google Test Class*?
