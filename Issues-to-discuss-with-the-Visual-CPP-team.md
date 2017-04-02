@@ -39,6 +39,11 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * A dedicated place to ask questions such as those would be nice
   * Could also make sure that issues such as [this one](https://connect.microsoft.com/VisualStudio/feedback/details/2288116/te-processhost-managed-exe-drops-some-test-results-when-reported-too-fast) (link broken :-) ) would be taken more seriously by MS
     * We spent quite a bit of time on this bug (including decompiling, providing sample solution, description of bug fix) and were rather annoyed about it being closed
+* Provide Azure resources to enable us to implement real end-to-end tests (maybe even UI tests)
+  * Most quality issues arise from VS integration, which is pretty hard to test
+  * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropirate VS licenses :-)
+* Provide certificate for signing VSIX
+  * No one has requested this - might still give users a slightly better installation experience
 
 ### Stuff to be covered by the blog entry
 * Options
