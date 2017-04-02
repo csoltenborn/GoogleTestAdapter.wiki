@@ -19,7 +19,7 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * What about *New C++ item -> Google Test Class*?
     * Or *New C++ item -> [[Type] Parameterized|Fixture] Google Test [with support for traits]*?
 
-### Improving the user experience
+### Improving the test adapter developer experience
 * Provide "support" for authors of test adapters
   * E.g., we haven't yet figured out why our adapter doesn't work with *Run after build*
   * E.g., our adapter used to not receive *Test run canceled* events, and we don't know how we fixed this
@@ -31,26 +31,11 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
 * Provide Azure resources to enable us to implement real end-to-end tests (maybe even UI tests)
   * Most quality issues arise from VS integration, which is pretty hard to test
   * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropirate VS licenses :-)
-
-### Project setup
-* Code within executables is difficult to test
-  * pre-build step of test project: create `.lib` file from `.exe` file
-  * can be avoided by creating minimal `.exe` project, but this can be cumbersome for large legacy projects - therefore:
-    * better way to do this?
-    * can VS make this easier?
-* Test projects can not reference other test projects
-  * since Google Test creates executables
-  * probably not a bug, but a feature - anyways: 
-    * better way to do this?
-    * can VS make this easier?
-
-### Test adapter development
-* Provide ways to adjust test explorer GUI
-  * E.g., parallel test execution has not been supported before VS2015.1, so we rolled our own support, but the (non-functional) *Parallel test execution* button is confusing for our users
 * make output streams available (also when debugging)
   * `LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output
 * Provide certificate for signing VSIX
   * No one has requested this - might still give users a slightly better installation experience
+
 
 ### Stuff to be covered by the blog entry
 * Options
@@ -97,3 +82,17 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
     * the fact that our user doesn't have problems after compiling the test for the first time might imply that VA has issues with macros
       * might be a good idea to contact VA support about this
     * therefore we will not discuss this on monday
+* Provide ways to adjust test explorer GUI
+  * E.g., parallel test execution has not been supported before VS2015.1, so we rolled our own support, but the (non-functional) *Parallel test execution* button is confusing for our users
+
+### Project setup
+* Code within executables is difficult to test
+  * pre-build step of test project: create `.lib` file from `.exe` file
+  * can be avoided by creating minimal `.exe` project, but this can be cumbersome for large legacy projects - therefore:
+    * better way to do this?
+    * can VS make this easier?
+* Test projects can not reference other test projects
+  * since Google Test creates executables
+  * probably not a bug, but a feature - anyways: 
+    * better way to do this?
+    * can VS make this easier?
