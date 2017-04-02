@@ -36,11 +36,6 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
     * better way to do this?
     * can VS make this easier?
 
-### Coding of tests
-* nothing so far
-
-### Test execution
-
 ### Test adapter development
 * Provide ways to adjust test explorer GUI
   * E.g., parallel test execution has not been supported before VS2015.1, so we rolled our own support, but the (non-functional) *Parallel test execution* button is confusing for our users
