@@ -19,10 +19,18 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * What about *New C++ item -> Google Test Class*?
     * Or *New C++ item -> [[Type] Parameterized|Fixture] Google Test [with support for traits]*?
 
-
-
-* DIA library is difficult to access
-  * TODO
+### Improving the user experience
+* Provide "support" for authors of test adapters
+  * E.g., we haven't yet figured out why our adapter doesn't work with *Run after build*
+  * E.g., our adapter used to not receive *Test run canceled* events, and we don't know how we fixed this
+  * A dedicated place to ask questions such as those would be nice
+  * Could also make sure that issues such as [this one](https://connect.microsoft.com/VisualStudio/feedback/details/2288116/te-processhost-managed-exe-drops-some-test-results-when-reported-too-fast) (link broken :-) ) would be taken more seriously by MS
+    * We spent quite a bit of time on this bug (including decompiling, providing sample solution, description of bug fix) and were rather annoyed about it being closed
+  * DIA library is difficult to access
+    * TODO
+* Provide Azure resources to enable us to implement real end-to-end tests (maybe even UI tests)
+  * Most quality issues arise from VS integration, which is pretty hard to test
+  * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropirate VS licenses :-)
 
 ### Project setup
 * Code within executables is difficult to test
@@ -41,15 +49,6 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * E.g., parallel test execution has not been supported before VS2015.1, so we rolled our own support, but the (non-functional) *Parallel test execution* button is confusing for our users
 * make output streams available (also when debugging)
   * `LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output
-* Provide "support" for authors of test adapters
-  * E.g., we haven't yet figured out why our adapter doesn't work with *Run after build*
-  * E.g., our adapter used to not receive *Test run canceled* events, and we don't know how we fixed this
-  * A dedicated place to ask questions such as those would be nice
-  * Could also make sure that issues such as [this one](https://connect.microsoft.com/VisualStudio/feedback/details/2288116/te-processhost-managed-exe-drops-some-test-results-when-reported-too-fast) (link broken :-) ) would be taken more seriously by MS
-    * We spent quite a bit of time on this bug (including decompiling, providing sample solution, description of bug fix) and were rather annoyed about it being closed
-* Provide Azure resources to enable us to implement real end-to-end tests (maybe even UI tests)
-  * Most quality issues arise from VS integration, which is pretty hard to test
-  * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropirate VS licenses :-)
 * Provide certificate for signing VSIX
   * No one has requested this - might still give users a slightly better installation experience
 
