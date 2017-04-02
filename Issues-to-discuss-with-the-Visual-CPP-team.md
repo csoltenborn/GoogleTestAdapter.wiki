@@ -7,6 +7,13 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
 * On VS2017, Google Test projects need to be built with VS setting *Linker -> Debugging -> Generate debug info* set to `/DEBUG:FULL` to receive test locations
   * Reason: DIA library does not support enumeration of global symbols with partial PDBs
   * https://developercommunity.visualstudio.com/content/problem/4631/dia-sdk-still-doesnt-support-debugfastlink.html
+* It would be extremely nice to be able to execute tests from the test code
+  * Think ReSharper C#
+  * We haven't done anything with respect to this since it appears to be rather complex
+    * Parsing C++ code
+    * Enhancing the editor
+    * Maybe not possible at all
+      * Hollywood principle: Test framework calls us, we can't call the test framework
 
 
 
@@ -33,13 +40,6 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
 * nothing so far
 
 ### Test execution
-* It would be extremely nice to be able to execute tests from the test code
-  * Think ReSharper C#
-  * We haven't done anything with respect to this since it appears to be rather complex
-    * Parsing C++ code
-    * Enhancing the editor
-    * Maybe not possible at all
-      * Hollywood principle: Test framework calls us, we can't call the test framework
 
 ### Test adapter development
 * Provide ways to adjust test explorer GUI
