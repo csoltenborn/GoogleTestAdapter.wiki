@@ -20,6 +20,7 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * What about *New project -> Google Test*?
   * What about *New C++ item -> Google Test Class*?
     * Or *New C++ item -> [[Type] Parameterized|Fixture] Google Test [with support for traits]*?
+* Extend support for parameterized / data driven tests
 
 ### Improving the test adapter developer experience
 * Provide "support" for authors of test adapters
