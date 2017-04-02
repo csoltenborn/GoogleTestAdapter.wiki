@@ -24,6 +24,8 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * One test case per parameterized test case set is reported to VS
   * At test execution time, one test result per parameter value is reported to VS (all test results refer to same test case)
   * Drawback: after test discovery, it is not possible to execute test cases for single parameter values (all or nothing)
+* Improve VS integration of test adapters pulled in as NuGet dependency
+  * Currently, our users can discover and run tests, but do not have options integration and toolbar
 
 ### Improving the test adapter developer experience
 * Provide "support" for authors of test adapters
