@@ -23,7 +23,13 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
 * nothing so far
 
 ### Test execution
-* nothing so far
+* It would be extremely nice to be able to execute tests from the test code
+  * Think ReSharper C#
+  * We haven't done anything with respect to this since it appears to be rather complex
+    * Parsing C++ code
+    * Enhancing the editor
+    * Maybe not possible at all
+      * Hollywood principle: Test framework calls us, we can't call the test framework
 
 ### Test adapter development
 * make it easy to launch test executables exactly as if they were launched with "F5"
