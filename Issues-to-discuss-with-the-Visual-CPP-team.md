@@ -1,9 +1,19 @@
 Microsoft has reached out to us for the sake of discussing ways to improve Google Test support based on our adapter. The following points are to be discussed with the Visual C++ team.
 
-### Project setup
+### Improving the user experience
+* make it easy to launch test executables exactly as if they were launched with "F5"
+  * e.g., DLLs configured through *Project -> Properties -> Linker -> Input -> Additional Dependencies* have to be added through our *PATH extension* option
+  * access to project settings of test executable is difficult (and thus we don't do it)
 * On VS2017, Google Test projects need to be built with VS setting *Linker -> Debugging -> Generate debug info* set to `/DEBUG:FULL` to receive test locations
   * Reason: DIA library does not support enumeration of global symbols with partial PDBs
   * https://developercommunity.visualstudio.com/content/problem/4631/dia-sdk-still-doesnt-support-debugfastlink.html
+
+
+
+* DIA library is difficult to access
+  * TODO
+
+### Project setup
 * Google Test projects are difficult to set up
   * What about *New project -> Google Test*?
   * What about *New C++ item -> Google Test Class*?
@@ -32,9 +42,6 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
       * Hollywood principle: Test framework calls us, we can't call the test framework
 
 ### Test adapter development
-* make it easy to launch test executables exactly as if they were launched with "F5"
-  * e.g., DLLs configured through *Project -> Properties -> Linker -> Input -> Additional Dependencies* have to be added through our *PATH extension* option
-  * access to project settings of test executable is difficult (and thus we don't do it)
 * Provide ways to adjust test explorer GUI
   * E.g., parallel test execution has not been supported before VS2015.1, so we rolled our own support, but the (non-functional) *Parallel test execution* button is confusing for our users
 * make output streams available (also when debugging)
