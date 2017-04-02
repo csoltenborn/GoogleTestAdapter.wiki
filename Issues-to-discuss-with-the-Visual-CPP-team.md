@@ -3,6 +3,8 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
 ### Improving the user experience
 * make it easy to launch test executables exactly as if they were launched with "F5"
   * e.g., DLLs configured through *Project -> Properties -> Linker -> Input -> Additional Dependencies* have to be added through our *PATH extension* option
+  * e.g., working directory for running tests
+  * e.g., contents of $(Macros) for command line parameters
   * access to project settings of test executable is difficult (and thus we don't do it)
 * On VS2017, Google Test projects need to be built with VS setting *Linker -> Debugging -> Generate debug info* set to `/DEBUG:FULL` to receive test locations
   * Reason: DIA library does not support enumeration of global symbols with partial PDBs
