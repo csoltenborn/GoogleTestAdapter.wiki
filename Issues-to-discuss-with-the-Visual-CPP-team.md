@@ -26,11 +26,6 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * Drawback: after test discovery, it is not possible to execute test cases for single parameter values (all or nothing)
 * Improve VS integration of test adapters pulled in as NuGet dependency
   * Currently, our users can discover and run tests, but do not have options integration and toolbar
-* Contribute more appropriate icons for toolbar
-  * Current icons are ok, but do not integrate into VS as nicely as they could
-  * We do not have any according skills
-* Contribute certificate for signing VSIX
-  * Note that no one has requested this - might still give users a slightly better installation experience
 
 ### Improving the test adapter developer experience
 * Provide "support" for authors of test adapters
@@ -51,6 +46,13 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropriate VS licenses :-)
 * make output streams available (also when debugging)
   * `IFrameworkHandle.LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output (to our knowledge)
+
+### Improving the user experience (minor things, not requested by users)
+* Contribute more appropriate icons for toolbar
+  * Current icons are ok, but do not integrate into VS as nicely as they could
+  * We do not have any according skills
+* Contribute certificate for signing VSIX
+  * Note that no one has requested this - might still give users a slightly better installation experience
 
 ### Stuff to be covered by the blog entry
 * Options
@@ -75,15 +77,3 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
     * Type parameterized tests
 * Pointer to our *SampleTests* solution?
   * Certainly needs some cleanup, but covers most functionality of Google Test/Google Test Adapter
-
-### Project setup
-* Code within executables is difficult to test
-  * pre-build step of test project: create `.lib` file from `.exe` file
-  * can be avoided by creating minimal `.exe` project, but this can be cumbersome for large legacy projects - therefore:
-    * better way to do this?
-    * can VS make this easier?
-* Test projects can not reference other test projects
-  * since Google Test creates executables
-  * probably not a bug, but a feature - anyways: 
-    * better way to do this?
-    * can VS make this easier?
