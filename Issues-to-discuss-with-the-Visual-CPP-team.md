@@ -26,6 +26,11 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * Drawback: after test discovery, it is not possible to execute test cases for single parameter values (all or nothing)
 * Improve VS integration of test adapters pulled in as NuGet dependency
   * Currently, our users can discover and run tests, but do not have options integration and toolbar
+* Contribute more appropriate icons for toolbar
+  * Current icons are ok, but do not integrate into VS as nicely as they could
+  * We do not have any according skills
+* Contribute certificate for signing VSIX
+  * Note that no one has requested this - might still give users a slightly better installation experience
 
 ### Improving the test adapter developer experience
 * Provide "support" for authors of test adapters
@@ -39,15 +44,13 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
     * Our "multi-version" support for test adapter framework is fragile / not future proof
   * A dedicated place to ask questions such as those would be nice
   * Could also make sure that issues such as [this one](https://connect.microsoft.com/VisualStudio/feedback/details/2288116/te-processhost-managed-exe-drops-some-test-results-when-reported-too-fast) (link broken :-) ) would be taken more seriously by MS
-    * We spent quite a bit of time on this bug (including decompiling, providing sample solution, description of bug fix) and were rather annoyed about it being closed
+    * We spent quite a bit of time on this bug (including figuring out that it's not our bug, decompiling, providing sample solution, description of bug fix) and were rather annoyed about it being closed
 * Provide Azure resources to enable us to implement real end-to-end tests (maybe even UI tests)
   * Most quality issues arise from VS integration, which is pretty hard to test automatically
     * And cumbersome to test manually due to VS versions/editions supported
   * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropriate VS licenses :-)
 * make output streams available (also when debugging)
   * `IFrameworkHandle.LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output (to our knowledge)
-* Provide certificate for signing VSIX
-  * Note that no one has requested this - might still give users a slightly better installation experience
 
 ### Stuff to be covered by the blog entry
 * Options
