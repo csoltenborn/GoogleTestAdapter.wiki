@@ -43,7 +43,7 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
 * Provide Azure resources to enable us to implement real end-to-end tests (maybe even UI tests)
   * Most quality issues arise from VS integration, which is pretty hard to test automatically
     * And cumbersome to test manually due to VS versions/editions supported
-  * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropirate VS licenses :-)
+  * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropriate VS licenses :-)
 * make output streams available (also when debugging)
   * `IFrameworkHandle.LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output (to our knowledge)
 * Provide certificate for signing VSIX
