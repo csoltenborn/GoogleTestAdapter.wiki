@@ -1,11 +1,14 @@
 Microsoft has reached out to us for the sake of discussing ways to improve Google Test support based on our adapter. The following points are to be discussed with the Visual C++ team.
 
 ### Improving the user experience
-* make it easy to launch test executables exactly as if they were launched with "F5"
-  * e.g., DLLs configured through *Project -> Properties -> Linker -> Input -> Additional Dependencies* have to be added through our *PATH extension* option
-  * e.g., working directory for running tests
-  * e.g., contents of $(Macros) for command line parameters
+* Make it easy to launch test executables exactly as if they were launched with "F5". Users have settings in the 
+debug page of their project properties and expect GoogleTestAdapter to use these.
   * access to project settings of test executable is difficult (and thus we don't do it)
+  * most issues were because working directory is not set properly ([#123](https://github.com/csoltenborn/GoogleTestAdapter/issues/123), [#97](https://github.com/csoltenborn/GoogleTestAdapter/issues/97), [#71](https://github.com/csoltenborn/GoogleTestAdapter/issues/71), [#58](https://github.com/csoltenborn/GoogleTestAdapter/issues/58), [#57](https://github.com/csoltenborn/GoogleTestAdapter/issues/57))
+  * one issue seems to be due to environment variables not set correctly ([#63](https://github.com/csoltenborn/GoogleTestAdapter/issues/63))
+  * we also have a *PATH extension* option which adds directories to the *$PATH* environment variable in order to help resolving DLLs. However it is unclear if this was really necessary if we respected working dir and environment variables correctly
+  * it could also be useful to know the *Command arguments* setup in Project > Properties > Debug, although this has not been requested
+  * inheriting settings from Project > Properties > Debug could be a useful default, but it shouldn't be the only way. E.g. teams would want to have their shared configuration in a *.gta.runsettings file. We currently support $(SolutionDir) and $(ExecutableDir) in those files. [Having also $(ProjectDir) would be really useful, but we currently don't know that value](https://github.com/csoltenborn/GoogleTestAdapter/issues/100). Ideally we would support all macros available in the project properties.
 * On VS2017, Google Test projects need to be built with VS setting *Linker -> Debugging -> Generate debug info* set to `/DEBUG:FULL` to receive test locations
   * Reason: DIA library does not support enumeration of global symbols with partial PDBs
   * https://developercommunity.visualstudio.com/content/problem/4631/dia-sdk-still-doesnt-support-debugfastlink.html
@@ -46,6 +49,7 @@ Microsoft has reached out to us for the sake of discussing ways to improve Googl
   * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropriate VS licenses :-)
 * make output streams available (also when debugging)
   * `IFrameworkHandle.LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output (to our knowledge)
+  * currently we're [jumping](https://github.com/csoltenborn/GoogleTestAdapter/blob/master/GoogleTestAdapter/Core/Helpers/ProcessExecutor.cs#L109) [through](https://github.com/csoltenborn/GoogleTestAdapter/tree/master/GoogleTestAdapter/VsDebuggerAttacherWrapper) [hoops](https://github.com/csoltenborn/GoogleTestAdapter/tree/master/GoogleTestAdapter/VsDebuggerAttacherWrapper) to start the process suspended with handles to output streams, attach the VS debugger, and continue the process.
 
 ### Improving the user experience (minor things, not requested by users)
 * Contribute more appropriate icons for toolbar
