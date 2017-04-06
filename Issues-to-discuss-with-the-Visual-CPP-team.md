@@ -41,7 +41,7 @@ debug page of their project properties and expect GoogleTestAdapter to use these
       * Would be nice to know how to this "the right way" (and improve user experience by not breaking our adapter that often)
     * Our "multi-version" support for test adapter framework is fragile / not future proof
   * A dedicated place to ask questions such as those would be nice
-  * Could also make sure that issues such as [this one](https://connect.microsoft.com/VisualStudio/feedback/details/2288116/te-processhost-managed-exe-drops-some-test-results-when-reported-too-fast) (link broken :-) ) would be taken more seriously by MS
+  * Could also make sure that issues such as [this one](https://connect.microsoft.com/VisualStudio/feedback/details/2288116/te-processhost-managed-exe-drops-some-test-results-when-reported-too-fast) (link broken :-) but content can also be found [here](https://social.msdn.microsoft.com/Forums/en-US/be2a6228-8484-4770-b6ca-0ceb4f7b5cb9/unit-test-adapter-for-visual-studio-some-test-cases-get-lost?forum=vsunittest)) would be taken more seriously by MS
     * We spent quite a bit of time on this bug (including figuring out that it's not our bug, decompiling, providing sample solution, description of bug fix) and were rather annoyed about it being closed
 * Provide Azure resources to enable us to implement real end-to-end tests (maybe even UI tests)
   * Most quality issues arise from VS integration, which is pretty hard to test automatically
