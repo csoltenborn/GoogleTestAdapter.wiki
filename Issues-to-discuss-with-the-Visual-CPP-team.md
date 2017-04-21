@@ -35,11 +35,11 @@ debug page of their project properties and expect GoogleTestAdapter to use these
   * Example questions we would like to ask/would have asked in the past:
     * We haven't yet figured out why our adapter doesn't work with *Run after build*
     * Our adapter used to not receive *Test run canceled* events, and we don't know how we fixed this
-    * DIA library is difficult to access
-      * Different DLLs for different VS versions
-      * Access via CLSID apparently stopped working with VS2017
-      * Would be nice to know how to this "the right way" (and improve user experience by not breaking our adapter that often)
-      * Our current approach is to be found [here](https://github.com/csoltenborn/GoogleTestAdapter/blob/master/GoogleTestAdapter/DiaResolver/DiaResolver.cs#L95)
+    * ~~DIA library is difficult to access~~
+      * ~~Different DLLs for different VS versions~~
+      * ~~Access via CLSID apparently stopped working with VS2017~~
+      * ~~Would be nice to know how to this "the right way" (and improve user experience by not breaking our adapter that often)~~
+      * ~~Our current approach is to be found [here](https://github.com/csoltenborn/GoogleTestAdapter/blob/master/GoogleTestAdapter/DiaResolver/DiaResolver.cs#L95)~~
     * Our "multi-version" support for test adapter framework is fragile / not future proof
   * A dedicated place to ask questions such as those would be nice
   * Could also make sure that issues such as [this one](https://connect.microsoft.com/VisualStudio/feedback/details/2288116/te-processhost-managed-exe-drops-some-test-results-when-reported-too-fast) (link broken :-) but content can also be found [here](https://social.msdn.microsoft.com/Forums/en-US/be2a6228-8484-4770-b6ca-0ceb4f7b5cb9/unit-test-adapter-for-visual-studio-some-test-cases-get-lost?forum=vsunittest)) would be taken more seriously by MS
