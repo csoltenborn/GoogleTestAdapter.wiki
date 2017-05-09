@@ -50,7 +50,8 @@ debug page of their project properties and expect GoogleTestAdapter to use these
   * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropriate VS licenses :-)
 * make output streams available (also when debugging)
   * `IFrameworkHandle.LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output (to our knowledge)
-  * currently we're [jumping](https://github.com/csoltenborn/GoogleTestAdapter/blob/master/GoogleTestAdapter/Core/Helpers/ProcessExecutor.cs#L109) [through](https://github.com/csoltenborn/GoogleTestAdapter/tree/master/GoogleTestAdapter/VsDebuggerAttacherWrapper) [hoops](https://github.com/csoltenborn/GoogleTestAdapter/tree/master/GoogleTestAdapter/VsDebuggerAttacherWrapper) to start the process suspended with handles to output streams, attach the VS debugger, and continue the process.
+  * ~~currently we're [jumping](https://github.com/csoltenborn/GoogleTestAdapter/blob/master/GoogleTestAdapter/Core/Helpers/ProcessExecutor.cs#L109) [through](https://github.com/csoltenborn/GoogleTestAdapter/tree/master/GoogleTestAdapter/VsDebuggerAttacherWrapper) [hoops](https://github.com/csoltenborn/GoogleTestAdapter/tree/master/GoogleTestAdapter/VsDebuggerAttacherWrapper) to start the process suspended with handles to output streams, attach the VS debugger, and continue the process.~~
+  * We have a reliable workaround in place by now, but it would still be nice for future adapters to be able to launch processes in debug mode and still access their output
 
 ### Improving the user experience (minor things, not requested by users)
 * Contribute more appropriate icons for toolbar
