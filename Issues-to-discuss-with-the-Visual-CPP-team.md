@@ -19,16 +19,16 @@ debug page of their project properties and expect GoogleTestAdapter to use these
     * Enhancing the editor
     * Maybe not possible at all
       * Hollywood principle: Test framework calls us, we can't call the test framework
-* Google Test projects are difficult to set up
-  * What about *New project -> Google Test*?
-  * What about *New C++ item -> Google Test Class*?
-    * Or *New C++ item -> [[Type] Parameterized|Fixture] Google Test [with support for traits]*?
+* ~~Google Test projects are difficult to set up (implemented in TAfGT, to be ported to GTA)~~
+  * ~~What about *New project -> Google Test*?~~
+  * ~~What about *New C++ item -> Google Test Class*?~~
+    * ~~Or *New C++ item -> [[Type] Parameterized|Fixture] Google Test [with support for traits]*?~~
 * Extend support for parameterized / data driven tests. Current state:
   * One test case per parameterized test case set is reported to VS
   * At test execution time, one test result per parameter value is reported to VS (all test results refer to same test case)
   * Drawback: after test discovery, it is not possible to execute test cases for single parameter values (all or nothing)
-* Improve VS integration of test adapters pulled in as NuGet dependency
-  * Currently, our users can discover and run tests, but do not have options integration and toolbar
+* ~~Improve VS integration of test adapters pulled in as NuGet dependency (according to MS, this is not possible)~~
+  * ~~Currently, our users can discover and run tests, but do not have options integration and toolbar~~
 
 ### Improving the test adapter developer experience
 * Provide "support" for authors of test adapters
@@ -47,39 +47,15 @@ debug page of their project properties and expect GoogleTestAdapter to use these
 * Provide Azure resources to enable us to implement real end-to-end tests (maybe even UI tests)
   * Most quality issues arise from VS integration, which is pretty hard to test automatically
     * And cumbersome to test manually due to VS versions/editions supported
-  * Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropriate VS licenses :-)
+  * ~~Is it possible to use coded UI tests against VS experimental instances? If yes: Provide appropriate VS licenses :-) (we don't do this for test stability reasons)~~
 * make output streams available (also when debugging)
   * `IFrameworkHandle.LaunchProcessWithDebuggerAttached()` returns id of running process => no way to access process output (to our knowledge)
   * ~~currently we're [jumping](https://github.com/csoltenborn/GoogleTestAdapter/blob/master/GoogleTestAdapter/Core/Helpers/ProcessExecutor.cs#L109) [through](https://github.com/csoltenborn/GoogleTestAdapter/tree/master/GoogleTestAdapter/VsDebuggerAttacherWrapper) [hoops](https://github.com/csoltenborn/GoogleTestAdapter/tree/master/GoogleTestAdapter/VsDebuggerAttacherWrapper) to start the process suspended with handles to output streams, attach the VS debugger, and continue the process.~~
   * We have a reliable workaround in place by now, but it would still be nice for future adapters to be able to launch processes in debug mode and still access their output
 
 ### Improving the user experience (minor things, not requested by users)
-* Contribute more appropriate icons for toolbar
-  * Current icons are ok, but do not integrate into VS as nicely as they could
-  * We do not have any according skills
-* Contribute certificate for signing VSIX
-  * Note that no one has requested this - might still give users a slightly better installation experience
-
-### Stuff to be covered by the blog entry
-* Options
-  * Print test output
-  * Additional test execution parameters
-  * Kill processes on cancel
-  * PATH extension
-  * Regex for test discovery
-  * Parallel test execution
-  * Debug mode (in case of problems)
-* Traits support
-  * With custom macros
-  * With regexes in options
-* Toolbar
-* Google Test
-  * Option *Break on failure*
-  * Option *Catch exceptions*
-  * Different test types?
-    * Simple tests
-    * Tests with fixtures
-    * Parameterized tests
-    * Type parameterized tests
-* Pointer to our *SampleTests* solution?
-  * Certainly needs some cleanup, but covers most functionality of Google Test/Google Test Adapter
+* ~~Contribute more appropriate icons for toolbar (have been contributed by MS)~~
+  * ~~Current icons are ok, but do not integrate into VS as nicely as they could~~
+  * ~~We do not have any according skills~~
+* ~~Contribute certificate for signing VSIX (we do not sign our extension; users can go for TAfGT if this is important for them)~~
+  * ~~Note that no one has requested this - might still give users a slightly better installation experience~~
