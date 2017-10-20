@@ -64,6 +64,7 @@ Releases are created from master branch. A commit results in a release deployed 
 To produce a release, follow the steps below.
 
 1. Change version in *appveyor.yml*, *VSPackage.nuspec*, and *README.md* (e.g., 1.0.2)
+1. Update VS Marketplace count in *README.md*
 1. Add release notes file to *VsPackage/Resources/ReleaseNotes* if it does not yet exist 
   * For the links to work on both GitHub and in our release notes dialog, make sure to only use *absolute* links (e.g. `[#48](https://github.com/csoltenborn/GoogleTestAdapter/issues/48)` instead of `#48`)
 1. Add version and date to *VsPackage/ReleaseNotes/History.cs*
