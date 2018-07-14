@@ -15,6 +15,7 @@ To build the test adapter, a one-time setup has to be performed. The TAfGT setup
     3) restore the solution's NuGet packages,
     4) copy the `msdia140.dll` DLLs from Visual Studio's `DIA SDK` folder into the according solution folders,
     5) and build the CLR assembly for DIA SDK.
+3) If you test build for Visual Studio 2017 and your installation is not either in `C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise` or `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community`, the environment variable `GTA_TESTS_VS2017` needs to be set to the correct path.
 
 Afterwards, the solution can be opened with Visual Studio 2017 or later; it should build without errors, and tests should all pass.
 
