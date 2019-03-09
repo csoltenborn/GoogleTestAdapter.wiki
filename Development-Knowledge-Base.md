@@ -1,20 +1,20 @@
 ## Building, testing, debugging
 
-The *Google Test Adapter* solution as configured such that two different adapters can be built from it: the ordiginal *Google Test Adapter* (GTA) and Microsoft's *Test Adapter for Google Test* (TAfGT). Of course, the rational behind this is that the majority of the code can be shared between the two adapters.
+The *Google Test Adapter* solution is configured such that two different adapters can be built from it: the original *Google Test Adapter* (GTA) and Microsoft's *Test Adapter for Google Test* (TAfGT). Of course, the rational behind this is that the majority of the code can be shared between the two adapters.
 
 As such, two flavors of the solution exist; the flavor to be built is configured via file `TestAdapterFlavor.props`.
 
+However, to make maintenance as well as contributors life easier, the TAfGT artifacts have been removed from the solution (not from the repository) for now. As soon as MS has merged the current GTA state into the TAfGT repository, the build instructions as archived below will be in place again. At that point in time, the following commits have to be reverted: df5a6b6, 10fd131
+
 ### Initial setup
 
-To build the test adapter, a one-time setup has to be performed. The TAfGT setup can be found [here](https://github.com/Microsoft/TestAdapterForGoogleTest/wiki/Development-Knowledge-Base). For the GTA flavor, proceed as follows:
+To build the test adapter, a one-time setup has to be performed:
 
 1) Check whether the paths defined at the beginning of the `build_preparation.bat` file are correct on your machine.
 2) Run `build_preparation.bat` from its folder. This will
-    1) generate build files from `.tt` templates,
-    2) remove the TAfGT-specific projects from the solution (to avoid build problems for now),
-    3) restore the solution's NuGet packages,
-    4) copy the `msdia140.dll` DLLs from Visual Studio's `DIA SDK` folder into the according solution folders,
-    5) and build the CLR assembly for DIA SDK.
+    1) restore the solution's NuGet packages,
+    2) copy the `msdia140.dll` DLLs from Visual Studio's `DIA SDK` folder into the according solution folders,
+    3) and build the CLR assembly for DIA SDK.
 3) If you test build for Visual Studio 2017 and your installation is not either in `C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise` or `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community`, the environment variable `GTA_TESTS_VS2017` needs to be set to the correct path.
 
 Afterwards, the solution can be opened with Visual Studio 2017 or later; it should build without errors, and tests should all pass.
@@ -88,3 +88,18 @@ After pushing, `README.md` points to a not yet existing release - make sure to f
 ### Generating fused Google Test source
 * Change to directory `googletest\googletest\scripts`
 * Execute command `python fuse_gtest_files.py fused-src`
+
+### Initial setup (archived until MS has merged current GTA state into the TAfGT repository)
+
+To build the test adapter, a one-time setup has to be performed. The TAfGT setup can be found [here](https://github.com/Microsoft/TestAdapterForGoogleTest/wiki/Development-Knowledge-Base). For the GTA flavor, proceed as follows:
+
+1) Check whether the paths defined at the beginning of the `build_preparation.bat` file are correct on your machine.
+2) Run `build_preparation.bat` from its folder. This will
+    1) generate build files from `.tt` templates,
+    2) remove the TAfGT-specific projects from the solution (to avoid build problems for now),
+    3) restore the solution's NuGet packages,
+    4) copy the `msdia140.dll` DLLs from Visual Studio's `DIA SDK` folder into the according solution folders,
+    5) and build the CLR assembly for DIA SDK.
+3) If you test build for Visual Studio 2017 and your installation is not either in `C:\Program Files (x86)\Microsoft Visual Studio\2017\Enterprise` or `C:\Program Files (x86)\Microsoft Visual Studio\2017\Community`, the environment variable `GTA_TESTS_VS2017` needs to be set to the correct path.
+
+Afterwards, the solution can be opened with Visual Studio 2017 or later; it should build without errors, and tests should all pass.
