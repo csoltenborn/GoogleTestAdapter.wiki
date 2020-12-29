@@ -1,6 +1,6 @@
 ### Google Test Documentation
 
-* [Overview](https://github.com/google/googletest/blob/master/googletest/docs/V1_7_Documentation.md)
+* [Overview](https://github.com/google/googletest/blob/master/googletest/docs/primer.md)
 
 
 ### VS Test Framework Documentation
