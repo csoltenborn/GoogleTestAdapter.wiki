@@ -7,7 +7,7 @@
 
 #### VS Test Framework Usage
 
-* [Configure unit tests by using a .runsettings file](https://msdn.microsoft.com/en-us/library/jj635153.aspx)
+* [Configure unit tests by using a .runsettings file](https://docs.microsoft.com/en-us/visualstudio/test/configure-unit-tests-by-using-a-dot-runsettings-file)
 * How to manage unit tests in Visual Studio 2012 Update 1
   * [Part 1 – Using Traits in the Unit Test Explorer](http://blogs.msdn.com/b/visualstudioalm/archive/2012/11/09/how-to-manage-unit-tests-in-visual-studio-2012-update-1-part-1-using-traits-in-the-unit-test-explorer.aspx)
   * [Part 2 – Using Traits with different test frameworks in the Unit Test Explorer](http://blogs.msdn.com/b/visualstudioalm/archive/2012/11/20/part-2-using-traits-with-different-test-frameworks-in-the-unit-test-explorer.aspx)
