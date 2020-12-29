@@ -17,6 +17,5 @@
 * The official [vstest documentation](https://github.com/Microsoft/vstest-docs) and, even better, the [source code](https://github.com/Microsoft/vstest)
 * [Writing a Visual Studio 2012 Unit Test Adapter](https://devblogs.microsoft.com/devops/writing-a-visual-studio-2012-unit-test-adapter/)
 * [Anatomy of the Chutzpah test adapter for VS 2012 RC](http://matthewmanela.com/blog/anatomy-of-the-chutzpah-test-adapter-for-vs-2012-rc/)
-* [Writing loggers for command line test runner vstest.console.exe](http://blogs.msdn.com/b/vikramagrawal/archive/2012/07/26/writing-loggers-for-command-line-test-runner-vstest-console-exe.aspx)
-* [Implementing Traits in custom Visual Studio Test Adapters](http://blogs.msdn.com/b/visualstudioalm/archive/2012/12/05/implementing-traits-in-custom-visual-studio-test-adapters.aspx)
-* [Running selective unit tests in VS 2012 RC using TestCaseFilter](http://blogs.msdn.com/b/vikramagrawal/archive/2012/07/23/running-selective-unit-tests-in-vs-2012-rc-using-testcasefilter.aspx)
+* [Implementing Traits in custom Visual Studio Test Adapters](https://devblogs.microsoft.com/devops/implementing-traits-in-custom-visual-studio-test-adapters/)
+* [Running selective unit tests in VS 2012 RC using TestCaseFilter](https://devblogs.microsoft.com/devops/running-selective-unit-tests-in-vs-2012-using-testcasefilter/)
