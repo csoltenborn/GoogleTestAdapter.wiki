@@ -5,10 +5,6 @@
 
 ### VS Test Framework Documentation
 
-#### General
-
-* [Collection of links related to unit testing in the MS universe](http://blogs.msdn.com/b/mathew_aniyan/archive/2012/05/17/content-index-for-unit-test.aspx)
-
 #### VS Test Framework Usage
 
 * [Configure unit tests by using a .runsettings file](https://msdn.microsoft.com/en-us/library/jj635153.aspx)
